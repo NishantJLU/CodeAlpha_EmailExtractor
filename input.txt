@@ -1,0 +1,5 @@
+Welcome to the CodeAlpha contact log!
+For general questions, reach out to alice@example.com, or support@example.org.
+If you need billing help, message billing.team@example.com.
+Please note that broken@ is an incomplete address and should be ignored.
+Also CC alice@example.com and info-desk@example.org!
